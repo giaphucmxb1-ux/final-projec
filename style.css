@@ -1,0 +1,5 @@
+.my-nav { display: flex; justify-content: space-around; background: #eee; }
+.my-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+img { border: 2px solid black; padding: 5px; border-radius: 10px; }
+a:hover { color: red; }
+li:nth-child(2) { font-weight: bold; }
