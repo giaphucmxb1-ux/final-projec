@@ -1,20 +1,22 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
+    <meta charset="UTF-8">
+    <title>Thư viện ảnh của tui</title>
+    
+    <!-- 1. Gọi file CSS ở trong thẻ <head> -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="my-nav">
-        <a href="#">Trang chủ</a>
-        <a href="#">Ảnh</a>
-        <a href="#">Liên hệ</a>
-    </nav>
-    <div class="my-grid">
-        <img src="https://via.placeholder.com/150" alt="ảnh 1">
-        <img src="https://via.placeholder.com/150" alt="ảnh 2">
-        <img src="https://via.placeholder.com/150" alt="ảnh 3">
-        <img src="https://via.placeholder.com/150" alt="ảnh 4">
-        <img src="https://via.placeholder.com/150" alt="ảnh 5">
+
+    <!-- Nội dung web của anh ở đây -->
+    <div class="gallery">
+        <!-- Ví dụ ảnh -->
+        <img src="anh1.jpg" alt="Mô tả ảnh 1">
     </div>
+
+    <!-- 2. Gọi file JS ở cuối thẻ <body> (ngay trước đóng body) -->
+    <!-- Cách này giúp web load nội dung xong xuôi rồi mới chạy JS, đỡ bị lỗi vặt -->
+    <script src="script.js"></script>
 </body>
 </html>
